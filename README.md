@@ -10,7 +10,9 @@ O objetivo é registrar minha evolução na linguagem, praticar os conceitos apr
 
 | Pasta | Descrição |
 |---|---|
-| `atividades-aula` | Exercícios e atividades desenvolvidos durante as aulas e estudos de Python. |
+| `atividades-aula` | Exercícios e atividades desenvolvidos durante as aulas. |
+| `desafio-python` | Desafios de programação para praticar a lógica e a resolução de problemas. |
+| `lab-python` | Laboratórios e atividades práticas para aplicar os conhecimentos adquiridos. |
 
 ## 🛠️ Tecnologias e ferramentas
 
