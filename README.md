@@ -50,4 +50,4 @@ Os estudos também exploram aplicações de Python na **Análise de Dados**, inc
 
 ---
 
-📌 **Repositório em constante atualização**, acompanhando minha evolução nos estudos de Python.
+📌 Desenvolvido durante o Bootcamp de Análise de Dados — Generation Brasil © 2026
